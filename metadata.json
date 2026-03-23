@@ -1,0 +1,5 @@
+{
+  "name": "Melis - Personal Assistant",
+  "description": "A conversational voice assistant for Mélissandre RAPOSE-PLACE, powered by Gemini Live API.",
+  "requestFramePermissions": ["microphone"]
+}
